@@ -3,7 +3,7 @@
 
 * [Use Cases](https://github.com/SFDO-Sprint-2019-Detroit/CumulusCI-Process-for-Customers-and-Partners/wiki/Use-Cases) - Under Construction
 * [How-To](https://github.com/SFDO-Sprint-2019-Detroit/CumulusCI-Process-for-Customers-and-Partners/wiki/How-To) - Under Construction 
-* Troubleshooting Setup - Under Construction
+* [Troubleshooting Set-Up](https://github.com/SFDO-Sprint-2019-Detroit/CumulusCI-Process-for-Customers-and-Partners/wiki/Troubleshooting-Set-Up) - Under Construction
 * [Presenting to Executives](https://github.com/SFDO-Sprint-2019-Detroit/CumulusCI-Process-for-Customers-and-Partners/wiki/Presenting-to-Executives%3F) - Under Construction
 * [What will this do for me?](https://github.com/SFDO-Sprint-2019-Detroit/CumulusCI-Process-for-Customers-and-Partners/wiki/What-will-this-do-for-me%3F) - Under Construction
 * [Lucid Chart Document](https://www.lucidchart.com/invitations/accept/3397ec69-67f1-4931-b618-5bd1f2ac3ffe)
