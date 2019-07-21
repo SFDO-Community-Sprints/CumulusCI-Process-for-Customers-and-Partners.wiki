@@ -1,9 +1,9 @@
 **CumulusCI Process for Customers & Partners**: The CumulusCi Process is a series of documents that helps both Partners and Customers set up there own GitHub and Cumulus CI Process to help update, maintain and document their builds. This is a base process with how-to documentation for each step. This process is also expandable based on your unique needs. 
 
-* Use Cases - Under Construction
-* How-To - Under Construction 
-* Presentation to Executives - Under Construction
-* What will this do for me? - Under Construction
+* [Use Cases](https://github.com/SFDO-Sprint-2019-Detroit/CumulusCI-Process-for-Customers-and-Partners/wiki/Use-Cases) - Under Construction
+* [How-To](https://github.com/SFDO-Sprint-2019-Detroit/CumulusCI-Process-for-Customers-and-Partners/wiki/How-To) - Under Construction 
+* [Presenting to Executives](https://github.com/SFDO-Sprint-2019-Detroit/CumulusCI-Process-for-Customers-and-Partners/wiki/Presenting-to-Executives%3F) - Under Construction
+* [What will this do for me?](https://github.com/SFDO-Sprint-2019-Detroit/CumulusCI-Process-for-Customers-and-Partners/wiki/What-will-this-do-for-me%3F) - Under Construction
 * [Lucid Chart Document](https://www.lucidchart.com/invitations/accept/3397ec69-67f1-4931-b618-5bd1f2ac3ffe)
 
 **How to Help**
