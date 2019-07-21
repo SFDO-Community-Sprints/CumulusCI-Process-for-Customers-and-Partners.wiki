@@ -7,4 +7,5 @@
 * [Lucid Chart Document](https://www.lucidchart.com/invitations/accept/3397ec69-67f1-4931-b618-5bd1f2ac3ffe)
 
 **How to Help**
+
 To help with this project click on the "Issues" tab at the top of the page. Review the issues and see if there is anything that you think you can help contribute. Reach out to Brennan Butler @ [Brennanbutler@nowitmatters.com](brennanbutler@nowitmatters.com), and we can get you set up with the access you need
