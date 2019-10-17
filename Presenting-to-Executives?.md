@@ -42,6 +42,12 @@ In our Organization the proposed way we will use this suite of products is:
 
 Let's discuss the cost of implementing GitHub and CumulusCI within our organization. The set-up for CumulusCI will take the time of the System Administrator and the staff members who will need to have their computers set up. The estimated time for this is 4 hours, this is included time for errors or issues that may arise. Then there will need to be 2 hours of training to get the staff up to speed on how to use the repositories and create scratch orgs.
 
-The cost of GitHub depends on how many projects we are working on at a time. The pricing ranges from $7.00/ month + $9.00 per month per user up to $50.00/month + $9.00 per user per month. 
+The cost of GitHub depends on how many projects we are working on at a time. The pricing ranges from $7.00/ month + $9.00 per month per user up to $50.00/month + $9.00 per user per month. The cost depends on how many private repositories are needed within our organization. 
+
+??? INSERT SCREENSHOT OF PRICING STRUCTURE????
+
+--Demo repository with issues and user stories and link here--
+
+
 
 
