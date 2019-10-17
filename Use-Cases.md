@@ -13,7 +13,7 @@ As a Partner, I want to be able to hold all build issues and versions in one pla
 
 
 ## Use Case 3: User Documentation
-As A Partner, I want to be able to give my clients easy and understandable User Documents.
+As a Partner, I want to be able to give my clients easy and understandable User Documents.
 
 # Solo Organizations
 
