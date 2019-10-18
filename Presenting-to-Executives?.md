@@ -25,7 +25,7 @@ GitHub can easily be used for Project Management with its suite of items includi
 
 We currently build the same functionality in multiple orgs. With CumulusCI & GitHub we are able to create a base package and push this to multiple organizations, then customize to each client's individual needs. Saving time and resources. Included in this we will be able to easily integrate other repositories on GitHub that we can then customize for our client's needs. These are currently being called Flavors and Toppings. 
 
-# Who will be using this system
+### Who will be using this system
 In our Organization the proposed way we will use this suite of products is:
 1. Internal Point and Click Development Staff
 2. Internal/External Developers
@@ -33,18 +33,17 @@ In our Organization the proposed way we will use this suite of products is:
 4. Clients - If needed.
 
 
-#Who will be in charge of the GitHub Organization Account
+### Who will be in charge of the GitHub Organization Account
 * Organization Account: Director of Technical Services/ Insert Appropriate Title
 * Repositories: Created by the Owner of the Organization Account, then assigned out to the Project Manager/Business Analyst for the Project Team
 * Access to Repositories: Will be dependant on the Project Team. Project Teams will only have access to the Repositories that are associated with their projects. 
 
-#Cost
+### Cost
 
 Let's discuss the cost of implementing GitHub and CumulusCI within our organization. The set-up for CumulusCI will take the time of the System Administrator and the staff members who will need to have their computers set up. The estimated time for this is 4 hours, this is included time for errors or issues that may arise. Then there will need to be 2 hours of training to get the staff up to speed on how to use the repositories and create scratch orgs.
 
-The cost of GitHub depends on how many projects we are working on at a time. The pricing ranges from $7.00/ month + $9.00 per month per user up to $50.00/month + $9.00 per user per month. The cost depends on how many private repositories are needed within our organization. 
+The cost of GitHub for a Company Account is $9.00 per month per user. With this price, we will have an unlimited number of Private Repositories. This will equal out to One Private Repository for each client.
 
-??? INSERT SCREENSHOT OF PRICING STRUCTURE????
 
 --Demo repository with issues and user stories and link here--
 
