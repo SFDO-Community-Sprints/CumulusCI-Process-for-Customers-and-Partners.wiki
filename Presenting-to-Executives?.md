@@ -45,7 +45,7 @@ Let's discuss the cost of implementing GitHub and CumulusCI within our organizat
 The cost of GitHub for a Company Account is $9.00 per month per user. With this price, we will have an unlimited number of Private Repositories. This will equal out to One Private Repository for each client.
 
 
---Demo repository with issues and user stories and link here--
+https://github.com/brennanbutlerRAD/ExecutiveDemo ---> Under Construction
 
 
 
