@@ -2,6 +2,8 @@
 
 ### ComulusCI & GitHub
 
+* **Master Branch** - Using the correct path with ComulusCI & Github allows for the Master Branch to always be ready to cut for release
+
 * **Release Management** - Updates to both managed and unmanaged packages can be released to all connected orgs
 
 * **Automated Release Notes** - _github_release_notes_ - Generates release notes by parsing pull request bodies of all merged requests between two tags, _github_release_report_ - Parses various GitHub release notes to various info
