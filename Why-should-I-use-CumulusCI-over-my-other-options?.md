@@ -17,5 +17,14 @@
 
 ## Why Robot over Manual Testing
 
+* **Setup & Teardown steps** - Automation for creating and deleting test records
+
+* **Testing** - All automated tests are run through both the REST API and the UI
+
+* **Waiting** - Waiting is automatically handled within the testing scripts
+
+* **Regression Testing** - The ability to create an edge case test in a .robot file. Withing the edge file you can keep all edge cases for later updates to ensure all edge cases pass any updates. (See Robot Framework Tutorial)
+
+
 
 
