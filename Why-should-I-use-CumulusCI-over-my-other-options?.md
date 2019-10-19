@@ -12,3 +12,5 @@
  
 * There is also a question about the **folder format**, with CumulusCI there are two commands that help with this: _dx_convert_from_ - Converts force-app directory in sfdx format into metadata format under src, _dx_convert_to_ - Converts src directory metadata format into sfdx format under force-app.
 
+* **Robot Framework** - This framework uses Python to create automated tasks the run against both the API and UI for testing purposes. For more information scroll to "Why Robot over Manual Testing"
+
