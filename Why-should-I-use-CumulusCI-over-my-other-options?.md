@@ -4,7 +4,7 @@
 
 * **Release Management** - Updates to both managed and unmanaged packages can be released to all connected orgs
 
-* **Automated Release Notes**
+* **Automated Release Notes** - _github_release_notes_ - Generates release notes by parsing pull request bodies of all merged requests between two tags, _github_release_report_ - Parses various GitHub release notes to various info
 
 * **Version Control** - Becuase items can be held in GitHub if/when there is an issue with a release you are able to roll it back to what it was before the release while you work out the bugs.
  
