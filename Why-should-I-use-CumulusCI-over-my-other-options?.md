@@ -14,3 +14,8 @@
 
 * **Robot Framework** - This framework uses Python to create automated tasks the run against both the API and UI for testing purposes. For more information scroll to "Why Robot over Manual Testing"
 
+
+## Why Robot over Manual Testing
+
+
+
