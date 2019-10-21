@@ -1,6 +1,6 @@
 ## Why should I use CumulusCI & GitHub over Point & Click Packaging?
 
-### ComulusCI & GitHub
+### CumulusCI & GitHub
 
 * **Master Branch** - Using the correct path with ComulusCI & Github allows for the Master Branch to always be ready to cut for release
 
